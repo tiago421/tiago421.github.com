@@ -1,4 +1,4 @@
-baseURL = "https://tiago421.github.io/"
+baseURL = "https://tgo18.github.io/"
 languageCode = "en-us"
 title = "Tiago Tech Notes"
 theme = "PaperMod"
@@ -44,7 +44,7 @@ Content = "I write about coding, architecture, and hands-on engineering practice
 
 [[params.socialIcons]]
 name = "github"
-url = "https://github.com/tiago421"
+url = "https://github.com/tgo18"
 
 [[menu.main]]
 identifier = "posts"
